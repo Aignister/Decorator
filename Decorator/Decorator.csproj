@@ -1,10 +1,21 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
-  <PropertyGroup>
-    <OutputType>Exe</OutputType>
-    <TargetFramework>net8.0</TargetFramework>
-    <ImplicitUsings>enable</ImplicitUsings>
-    <Nullable>enable</Nullable>
-  </PropertyGroup>
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net10.0-windows</TargetFramework>
+		<RootNamespace>Decorator_Bridge</RootNamespace>
+		<Nullable>enable</Nullable>
+		<UseWindowsForms>true</UseWindowsForms>
+		<ImplicitUsings>enable</ImplicitUsings>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Material.Icons" Version="3.0.0" />
+		<PackageReference Include="Material.Icons.Avalonia" Version="3.0.0" />
+		<PackageReference Include="MaterialDesignColors" Version="5.3.1" />
+		<PackageReference Include="MaterialDesignThemes" Version="5.3.1" />
+		<PackageReference Include="MaterialSkin.2" Version="2.3.1" />
+		<PackageReference Include="Xamarin.Forms.Visual.Material" Version="5.0.0.2662" />
+	</ItemGroup>
 
 </Project>

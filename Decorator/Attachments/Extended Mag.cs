@@ -2,7 +2,7 @@
 {
     public AttExtendedMag(WeaponComponent weapon) : base(weapon) 
     {
-        weapon.SetBehavior(new ExtendedMagBehavior());
+        _behavior = new ExtendedMagBehavior();
     }
 
     public override string Nombre => _weapon.Nombre;

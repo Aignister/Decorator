@@ -14,7 +14,7 @@
     public abstract int Precio { get; }
     public abstract string Descripcion { get; }
 
-    public virtual void Disparar() => _behavior.Disparar(Nombre, Dano, Precision);
-    public virtual void Inspeccionar() => _behavior.Inspeccionar(Descripcion);
-    public virtual void Recargar() => _behavior.Recargar(Nombre);
+    public virtual string Disparar() => _behavior.Disparar(Nombre, Dano, Precision);
+    public virtual string Inspeccionar() => _behavior.Inspeccionar(Descripcion);
+    public virtual string Recargar() => _behavior.Recargar(Nombre);
 }

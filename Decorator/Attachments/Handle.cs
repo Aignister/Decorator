@@ -2,7 +2,7 @@
 {
     public AttHandle(WeaponComponent weapon) : base(weapon) 
     {
-        weapon.SetBehavior(new HandleBehavior());
+        _behavior = new HandleBehavior();
     }
 
     public override string Nombre => _weapon.Nombre;

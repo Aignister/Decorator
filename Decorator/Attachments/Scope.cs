@@ -2,7 +2,7 @@
 {
     public AttScope(WeaponComponent weapon) : base(weapon) 
     {
-        weapon.SetBehavior(new ScopeBehavior());
+        _behavior = new ScopeBehavior();
     }
 
     public override string Nombre => _weapon.Nombre;

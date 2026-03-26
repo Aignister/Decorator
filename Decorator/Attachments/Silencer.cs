@@ -2,7 +2,7 @@
 {
     public AttSilencer(WeaponComponent weapon) : base(weapon) 
     {
-        weapon.SetBehavior(new SilencedBehavior());
+        _behavior = new SilencerBehavior();
     }
 
     public override string Nombre => _weapon.Nombre;
