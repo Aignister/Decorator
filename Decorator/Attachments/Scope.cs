@@ -1,6 +1,9 @@
 ﻿public class AttScope : WeaponDecorator
 {
-    public AttScope(WeaponComponent weapon) : base(weapon) { }
+    public AttScope(WeaponComponent weapon) : base(weapon) 
+    {
+        weapon.SetBehavior(new ScopeBehavior());
+    }
 
     public override string Nombre => _weapon.Nombre;
     public override int Dano => _weapon.Dano;

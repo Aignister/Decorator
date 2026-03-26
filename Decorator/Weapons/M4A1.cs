@@ -1,5 +1,7 @@
 ﻿public class WeaponM4A1 : WeaponComponent
 {
+    public WeaponM4A1() => _behavior = new DefaultBehavior();
+
     public override string Nombre => "M4A1";
     public override int Dano => 80;
     public override int Precision => 60;

@@ -1,5 +1,7 @@
 ﻿public class WeaponMAC10 : WeaponComponent
 {
+    public WeaponMAC10() => _behavior = new DefaultBehavior();
+
     public override string Nombre => "MP9";
     public override int Dano => 50;
     public override int Precision => 45;

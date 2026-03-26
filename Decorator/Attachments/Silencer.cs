@@ -1,6 +1,9 @@
 ﻿public class AttSilencer : WeaponDecorator
 {
-    public AttSilencer(WeaponComponent weapon) : base(weapon) { }
+    public AttSilencer(WeaponComponent weapon) : base(weapon) 
+    {
+        weapon.SetBehavior(new SilencedBehavior());
+    }
 
     public override string Nombre => _weapon.Nombre;
     public override int Dano => _weapon.Dano -20;

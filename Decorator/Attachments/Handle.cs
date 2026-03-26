@@ -1,6 +1,9 @@
 ﻿public class AttHandle : WeaponDecorator
 {
-    public AttHandle(WeaponComponent weapon) : base(weapon) { }
+    public AttHandle(WeaponComponent weapon) : base(weapon) 
+    {
+        weapon.SetBehavior(new HandleBehavior());
+    }
 
     public override string Nombre => _weapon.Nombre;
     public override int Dano => _weapon.Dano;
