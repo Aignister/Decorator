@@ -1,11 +1,11 @@
-﻿public class SilencedBehavior : IWeaponBehavior
+﻿public class SilencerBehavior : IWeaponBehavior
 {
-    public void Disparar(string nombre, int dano, int precision)
-        => Console.WriteLine($"Disparo silenciado de: {nombre}, con daño de: {dano}, y precision de: {precision}");
+    public string Disparar(string nombre, int dano, int precision)
+        => $"Disparo silenciado de: {nombre}, con daño de: {dano}, y precision de: {precision}";
 
-    public void Inspeccionar(string descripcion)
-        => Console.WriteLine($"Inspeccion de: {descripcion} silenciada");
+    public string Inspeccionar(string descripcion)
+        => $"Inspeccion de: {descripcion} silenciada";
 
-    public void Recargar(string nombre)
-        => Console.WriteLine($"Recargando: {nombre} silenciada");
+    public string Recargar(string nombre)
+        => $"Recargando: {nombre} silenciada";
 }
