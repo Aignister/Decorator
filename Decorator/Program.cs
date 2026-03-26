@@ -1,20 +1,18 @@
-﻿internal class Program
+namespace Patron_de_diseno_Decorator_Equipos
 {
-    private static void Main(string[] args)
+    internal static class Program
     {
-        WeaponComponent arma = new WeaponUSP();
-
-        arma = new AttSilencer(arma);
-        arma = new AttHandle(arma);
-        arma = new AttExtendedMag(arma);
-
-        Console.WriteLine("Arma final");
-        Console.WriteLine($"Nombre: {arma.Nombre}");
-        Console.WriteLine($"Daño: {arma.Dano}");
-        Console.WriteLine($"Precision: {arma.Precision}");
-        Console.WriteLine($"Precio: {arma.Precio}");
-        Console.WriteLine($"Descripcion: {arma.Descripcion}");
-
-        Console.ReadKey();
+        /// <summary>
+        ///  The main entry point for the application.
+        /// </summary>
+        [STAThread]
+        static void Main()
+        {
+            // To customize application configuration such as set high DPI settings or default font,
+            // see https://aka.ms/applicationconfiguration.
+            ApplicationConfiguration.Initialize();
+            Application.Run(new Form1());
+        }
+       
     }
 }
